@@ -1,0 +1,167 @@
+<!doctype html>
+<!-- Template by quackit.com -->
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>2 Rows, 2 Columns, D</title>
+    <style type="text/css">
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        height: 100%;
+        max-height: 100%;
+        line-height: 1.5em;
+      }
+
+      html {
+        font-family: "PT Serif", Georgia, "Times New Roman", serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "PT Sans", Helvetica, Arial, sans-serif;
+        font-weight: 400;
+        color: #291600;
+        letter-spacing: -0.025rem;
+      }
+
+      main {
+        position: fixed;
+        left: 230px; /* Width of the nav bar */
+        bottom: 100px; /* Set this to the height of the footer */
+        right: 0;
+        top: 0;
+        bottom: 0;
+        overflow: auto;
+        background: #ffffcc;
+        border-top: #ffff00 solid 6px;
+      }
+
+      #nav {
+        position: absolute;
+        left: 0;
+        top: 0;
+        bottom: 0;
+        width: 230px;
+        overflow: auto; /* Scrollbars will appear on this frame only when there's enough content to require scrolling. To disable scrollbars, change to "hidden", or use "scroll" to enable permanent scrollbars */
+        color: #c300ff;
+        background: #f6d8ff;
+        border-right: #c300ff solid 6px;
+      }
+
+      #footer {
+        position: absolute;
+        left: 230px;
+        bottom: 0;
+        width: 100%;
+        height: 46px;
+        overflow: hidden; /* Disables scrollbars on the footer frame. To enable scrollbars, change "hidden" to "scroll" */
+        background: #def3b5;
+        border-top: #aaff00 solid 6px;
+        border-left: #c300ff solid 6px;
+      }
+
+      #logo {
+        padding: 10px;
+      }
+
+      .innertube {
+        margin: 15px; /* Provides padding for the content */
+      }
+
+      p {
+        color: rgb(0, 92, 0);
+      }
+
+      nav h1 {
+        color: #291600;
+      }
+
+      nav ul {
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+        color: #c300ff;
+      }
+
+      nav ul a {
+        text-decoration: none;
+        color: #c300ff;
+      }
+
+      /*IE6 fix*/
+      * html body {
+        padding: 0 0 100px 230px; /* Set the third value to the height of the footer and last value to the width of the nav */
+      }
+
+      * html main {
+        height: 100%;
+        width: 100%;
+      }
+
+      marquee {
+        font-family: "PT Serif", Georgia, "Times New Roman", serif;
+        font-size: 18px;
+        color: #291600;
+      }
+    </style>
+
+    <script type="text/javascript">
+      /* =============================
+			This script generates sample text for the body content. 
+			You can remove this script and any reference to it. 
+			 ============================= */
+      var bodyText = [
+        "Remember, you are unique, just like everybody else.",
+        "Too much agreement kills a good chat.",
+        "Get your facts first, then you can distort them as you please.",
+        "I intend to live forever. So far, so good.",
+        "</p><p>A clear conscience is usually a sign of a bad memory.",
+        "What's another word for Thesaurus?",
+        "<h3>Heading</h3><p>Experience is something you don't get until just after you need it.",
+      ];
+      function generateText(sentenceCount) {
+        for (var i = 0; i < sentenceCount; i++)
+          document.write(bodyText[Math.floor(Math.random() * 7)] + " ");
+      }
+    </script>
+  </head>
+
+  <body>
+    <main>
+      <div class="innertube">
+        <h1></h1>
+        <p>
+          
+        </p>
+      </div>
+    </main>
+
+    <nav id="nav">
+      <div class="innertube">
+        <h1>Heading</h1>
+        <ul>
+          <li><a href="gp.html">Guitar Pro</a></li>
+          <li><a href="ace.html">ACE</a></li>
+          <li><a href="nashville.html">Nashville</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <footer id="footer">
+      <div id="logo">
+        <marquee>
+          🙏🏻 What a friend we have in Jesus, all our sins and griefs to bear! What
+          a privilege to carry everything to God in prayer! O what peace we
+          often forfeit, O what needless pain we bear, all because we do not
+          carry everything to God in prayer! 🙏🏻 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ❤️ Heal the sick, cleanse the lepers, raise the dead, cast out devils: ❤️ &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 🌹 freely ye have received, freely give. 🌹 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 💐 Do Do not err, my beloved brethren. Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning. 💐
+        </marquee>
+      </div>
+    </footer>
+  </body>
+</html>
